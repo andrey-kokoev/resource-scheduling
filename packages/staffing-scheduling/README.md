@@ -80,3 +80,10 @@ If you want a boundary-first explanation of what enters and leaves the solver, s
 
 - [docs/010-baseline-repair-workflow.md](./docs/010-baseline-repair-workflow.md)
 - [docs/011-recurring-scheduling-boundary.md](./docs/011-recurring-scheduling-boundary.md)
+
+## License scope
+
+Earlier Apache-2.0 grants remain valid. Policy B applies only to qualifying
+new contributions. It excludes Anthropic and prohibits direct or indirect
+submission of covered material to Anthropic services, including Claude and
+Claude Code. See [LICENSE](LICENSE) for the baseline, scope and exceptions.
